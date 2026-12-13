@@ -1,0 +1,12 @@
+node_modules/
+__pycache__/
+*.pyc
+*.db*
+*.sqlite*
+*.log
+.env*
+*.key
+*.pem
+data/
+reports/
+.venv/
